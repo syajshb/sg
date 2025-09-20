@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>六位帅哥展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px 0;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        h1::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #3498db, #2c3e50);
+            border-radius: 2px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+            margin-top: 15px;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-img {
+            height: 280px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .card-img div {
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+        }
+        
+        .card:hover .card-img div {
+            transform: scale(1.1);
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card h3 {
+            font-size: 1.5rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .card p {
+            color: #7f8c8d;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .tag {
+            background: #eaf2f8;
+            color: #3498db;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>六位帅哥展示</h1>
+            <p class="subtitle">欣赏不同风格的男性魅力</p>
+        </header>
+        
+        <div class="gallery">
+            <!-- 帅哥1 -->
+            <div class="card">
+                <div class="card-img">
+                    <div style="background-color: #3498db; display: flex; justify-content: center; align-items: center; color: white; font-size: 24px; font-weight: bold;">商务精英</div>
+                </div>
+                <div class="card-content">
+                    <h3>王中超</h3>
+                    <p>资深商务顾问，擅长企业战略规划与市场拓展。热爱登山和阅读，认为不断挑战自我是生活的真谛。</p>
+                    <div class="tags">
+                        <span class="tag">商务</span>
+                        <span class="tag">成熟</span>
+                        <span class="tag">稳重</span>
+                        <span class="tag">闷骚</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 帅哥2 -->
+            <div class="card">
+                <div class="card-img">
+                    <div style="background-color: #2ecc71; display: flex; justify-content: center; align-items: center; color: white; font-size: 24px; font-weight: bold;">阳光少年</div>
+                </div>
+                <div class="card-content">
+                    <h3>陈昌喆</h3>
+                    <p>大学生物系学生，校篮球队队长。活泼开朗，喜欢交朋友，梦想是成为一名保护野生动物的生物学家。</p>
+                    <div class="tags">
+                        <span class="tag">阳光</span>
+                        <span class="tag">活力</span>
+                        <span class="tag">运动</span>
+                        <span class="tag">闷骚</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 帅哥3 -->
+            <div class="card">
+                <div class="card-img">
+                    <div style="background-color: #e74c3c; display: flex; justify-content: center; align-items: center; color: white; font-size: 24px; font-weight: bold;">艺术创作者</div>
+                </div>
+                <div class="card-content">
+                    <h3>张星旗</h3>
+                    <p>独立摄影师和画家，擅长捕捉生活中的美好瞬间。认为艺术是表达情感的最佳方式，作品曾在多个城市展出。</p>
+                    <div class="tags">
+                        <span class="tag">艺术</span>
+                        <span class="tag">创意</span>
+                        <span class="tag">敏感</span>
+                        <span class="tag">闷骚</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 帅哥4 -->
+            <div class="card">
+                <div class="card-img">
+                    <div style="background-color: #f39c12; display: flex; justify-content: center; align-items: center; color: white; font-size: 24px; font-weight: bold;">科技极客</div>
+                </div>
+                <div class="card-content">
+                    <h3>盛衍</h3>
+                    <p>软件工程师，人工智能领域专家。热爱编程和机器人技术，闲暇时喜欢玩电子游戏和看科幻电影。</p>
+                    <div class="tags">
+                        <span class="tag">科技</span>
+                        <span class="tag">智慧</span>
+                        <span class="tag">创新</span>
+                        <span class="tag">帅到爆炸</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 帅哥5 -->
+            <div class="card">
+                <div class="card-img">
+                    <div style="background-color: #9b59b6; display: flex; justify-content: center; align-items: center; color: white; font-size: 24px; font-weight: bold;">音乐才子</div>
+                </div>
+                <div class="card-content">
+                    <h3>王子健</h3>
+                    <p>职业钢琴家兼作曲家，毕业于茱莉亚音乐学院。擅长古典音乐和现代爵士，已在多个国家举办过独奏会。</p>
+                    <div class="tags">
+                        <span class="tag">音乐</span>
+                        <span class="tag">优雅</span>
+                        <span class="tag">才华</span>
+                        <span class="tag">闷骚</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 帅哥6 -->
+            <div class="card">
+                <div class="card-img">
+                    <div style="background-color: #1abc9c; display: flex; justify-content: center; align-items: center; color: white; font-size: 24px; font-weight: bold;">运动健将</div>
+                </div>
+                <div class="card-content">
+                    <h3>黄志成</h3>
+                    <p>专业健身教练和营养师，擅长定制个性化训练方案。坚信健康的生活方式能带来积极的人生态度。</p>
+                    <div class="tags">
+                        <span class="tag">健康</span>
+                        <span class="tag">力量</span>
+                        <span class="tag">自律</span>
+                        <span class="tag">闷骚</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 帅哥展示页面 | 设计精美，魅力无限</p>
+        </footer>
+    </div>
+</body>
+</html>
